@@ -1,0 +1,20 @@
+What is Retrieval-Augmented Generation (RAG)?
+
+"
+    "Retrieval-Augmented Generation is a design pattern that connects a language model to an external knowledge source. "
+    "Before answering a question, the application retrieves relevant passages from documents. The language model then uses "
+    "those passages to produce a grounded answer.
+
+"
+    "What are embeddings?
+
+"
+    "An embedding is a numerical vector that represents the meaning of text. Text with similar meanings is often mapped to "
+    "nearby points in vector space. A vector database stores these vectors and helps find relevant passages for a query.
+
+"
+    "What is chunking?
+
+"
+    "Chunking divides a long document into smaller sections. Overlap keeps a small amount of text from one chunk in the next "
+    "chunk so that useful context is less likely to be lost at boundaries.
